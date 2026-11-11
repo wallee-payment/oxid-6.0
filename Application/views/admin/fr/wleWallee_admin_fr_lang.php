@@ -45,6 +45,7 @@ $aLang = array(
     'wle_wallee_Settings saved successfully.' => 'Paramètres enregistrés avec succès.',
     'wle_wallee_Payment methods successfully synchronized.' => 'Modes de paiement synchronisés avec succès.',
     'wle_wallee_Webhook URL updated.' => 'URL du webhook mise à jour.',
+    'wle_wallee_Webhook URL registered in the space: !url' => 'URL du webhook enregistrée dans l\'espace : !url',
     //TODO remove uneeded
     
     'wle_wallee_Download Invoice' => 'Télécharger la facture',

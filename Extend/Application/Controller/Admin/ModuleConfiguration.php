@@ -65,8 +65,11 @@ class ModuleConfiguration extends ModuleConfiguration_parent
                 $webhookService->install(WalleeModule::settings()->getSpaceId(), $newUrl);
                 if ($oldUrl !== $newUrl) {
                     WalleeModule::settings()->setWebhookUrl($newUrl);
-                    WalleeModule::addMessage(WalleeModule::instance()->translate("Webhook URL updated successfully."));
                 }
+                // Shown on every save, so the registered url can be compared with the listeners in the
+                // portal without looking them up there.
+                WalleeModule::addMessage(WalleeModule::instance()->translate(
+                    "Webhook URL registered in the space: !url", true, array('!url' => $newUrl)));
             } catch (\Throwable $e) {
                 WalleeModule::log(Logger::ERROR, "Unable to synchronize settings: {$e->getMessage()}.");
                 WalleeModule::getUtilsView()->addErrorToDisplay($e->getMessage());
