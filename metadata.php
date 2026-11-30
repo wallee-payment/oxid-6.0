@@ -29,7 +29,7 @@ $aModule = array(
         'en' => 'WLE Wallee Module'
     ),
     'thumbnail' => 'out/pictures/picture.png',
-    'version' => '1.0.59',
+    'version' => '1.0.60',
     'author' => 'customweb GmbH',
     'url' => 'https://www.customweb.com',
     'email' => 'info@customweb.com',
@@ -127,6 +127,12 @@ $aModule = array(
             'name' => 'wleWalleeEnforceConsistency',
             'type' => 'bool',
             'value' => true
+        ),
+        array(
+            'group' => 'wleWalleeShopSettings',
+            'name' => 'wleWalleeGdpr',
+            'type' => 'bool',
+            'value' => false
         ),
         array(
             'group' => 'wleWalleeShopSettings',

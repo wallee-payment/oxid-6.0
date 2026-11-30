@@ -25,6 +25,7 @@ $aLang = array(
     'SHOP_MODULE_wleWalleeInvoiceDoc' => 'Fattura doc',
     'SHOP_MODULE_wleWalleePackingDoc' => 'Imballaggio Doc',
     'SHOP_MODULE_wleWalleeEnforceConsistency' => 'Imponi la coerenza',
+    'SHOP_MODULE_wleWalleeGdpr' => 'Modalità GDPR',
     'SHOP_MODULE_wleWalleeLogLevel' => 'Log Level',
     'SHOP_MODULE_wleWalleeLogLevel_' => ' - ',
     'SHOP_MODULE_wleWalleeLogLevel_Error' => 'Error',
@@ -41,6 +42,7 @@ $aLang = array(
     'HELP_SHOP_MODULE_wleWalleeInvoiceDoc' => 'Puoi consentire ai clienti di scaricare le fatture nella loro area account.',
     'HELP_SHOP_MODULE_wleWalleePackingDoc' => 'Puoi consentire ai clienti di scaricare i documenti di trasporto nell\'area del loro account.',
     'HELP_SHOP_MODULE_wleWalleeEnforceConsistency' => 'Richiedi che le voci della transazione corrispondano a quelle dell\'ordine di acquisto in Magento. Ciò potrebbe comportare che i metodi di pagamento wallee non siano disponibili per il cliente in alcuni casi. In cambio, è garantito che solo i dati corretti vengano trasmessi a wallee..',
+    'HELP_SHOP_MODULE_wleWalleeGdpr' => 'Se attivata, i dati del cliente non vengono condivisi con la piattaforma wallee durante il recupero dei metodi di pagamento disponibili. Di conseguenza, il negozio potrebbe mostrare metodi di pagamento che il cliente non può selezionare, poiché non sono disponibili per quel cliente sulla piattaforma wallee.',
     
     'wle_wallee_Settings saved successfully.' => 'Impostazioni salvate correttamente.',
     'wle_wallee_Payment methods successfully synchronized.' => 'Metodi di pagamento sincronizzati con successo.',

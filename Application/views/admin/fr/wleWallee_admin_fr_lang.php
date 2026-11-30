@@ -25,6 +25,7 @@ $aLang = array(
     'SHOP_MODULE_wleWalleeInvoiceDoc' => 'Document de facturation',
     'SHOP_MODULE_wleWalleePackingDoc' => 'Document d\'emballage',
     'SHOP_MODULE_wleWalleeEnforceConsistency' => 'Appliquer la cohérence',
+    'SHOP_MODULE_wleWalleeGdpr' => 'Mode RGPD',
     'SHOP_MODULE_wleWalleeLogLevel' => 'Log Level',
     'SHOP_MODULE_wleWalleeLogLevel_' => ' - ',
     'SHOP_MODULE_wleWalleeLogLevel_Error' => 'Error',
@@ -41,6 +42,7 @@ $aLang = array(
     'HELP_SHOP_MODULE_wleWalleeInvoiceDoc' => 'Vous pouvez autoriser les clients à télécharger des factures dans leur espace de compte.',
     'HELP_SHOP_MODULE_wleWalleePackingDoc' => 'Vous pouvez autoriser les clients à télécharger les bordereaux d\'expédition dans leur espace de compte.',
     'HELP_SHOP_MODULE_wleWalleeEnforceConsistency' => 'Exiger que les rubriques de la transaction correspondent à celles du bon de commande dans Magento. Il peut en résulter que les méthodes de paiement wallee ne sont pas disponibles pour le client dans certains cas. En retour, il est garanti que seules des données correctes sont transmises à wallee.',
+    'HELP_SHOP_MODULE_wleWalleeGdpr' => 'Lorsque cette option est activée, les données du client ne sont pas partagées avec la plateforme wallee lors de la récupération des méthodes de paiement disponibles. Par conséquent, la boutique peut afficher des méthodes de paiement que le client ne peut pas sélectionner, car elles ne sont pas disponibles pour ce client sur la plateforme wallee.',
     
     'wle_wallee_Settings saved successfully.' => 'Paramètres enregistrés avec succès.',
     'wle_wallee_Payment methods successfully synchronized.' => 'Modes de paiement synchronisés avec succès.',
